@@ -113,17 +113,17 @@ export const experiences: Experience[] = [
   {
     company: 'BOLD Technology Systems',
     role: 'Senior Software Engineer',
-    location: 'Noida, India',
+    location: 'Greater Noida, India',
     period: 'Sep 2026 - Present',
     summary:
       'Build and operate Java microservices for Monster’s employer and job-poster accounts platform on AWS.',
     highlights: [
-      'Ship backend features for account balances, spending and usage tracking, account updates, and internal account-data access.',
-      'Work on services that publish and consume events through Amazon Kinesis, SQS, and SNS, apply account business rules, and persist changes in Amazon RDS for MySQL and DynamoDB.',
+      'Ship backend features for account balances and updates, and integrate Zuora APIs to manage subscriptions and track spending and usage.',
+      'Connect internal services through Amazon SNS, SQS, and an internally managed event orchestrator. Work with Amazon Kinesis event flows and persist account updates in Amazon RDS for MySQL and DynamoDB.',
       'Tuned JVM memory settings in Kubernetes pods and reduced replica counts on high-use services based on observed demand. Support zero-downtime releases through GitHub, Jenkins, and Spinnaker.',
       'Built and shared GitHub Copilot agents that locate relevant code, analyze Jira tickets, document business and code flows, and carry approved changes through implementation, testing, and pull requests with human review and rollback support.',
     ],
-    stack: ['Java 11', 'Java 17', 'Java 21', 'Microservices', 'AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB', 'Jenkins', 'Spinnaker', 'GitHub Copilot'],
+    stack: ['Java 11', 'Java 17', 'Java 21', 'Zuora APIs', 'Microservices', 'AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB', 'Jenkins', 'Spinnaker', 'GitHub Copilot'],
   },
   {
     company: 'NTT DATA',
