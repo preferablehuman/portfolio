@@ -75,7 +75,7 @@ export const profile = {
     'Before BOLD, I worked on healthcare integrations at NTT DATA and automotive vehicle configuration at Capgemini. My graduate work covered cloud data pipelines and privacy-oriented model serving.',
   ],
   stats: [
-    { label: 'Current role', value: 'Software Engineer at BOLD' },
+    { label: 'Current role', value: 'Senior Software Engineer at BOLD' },
     { label: 'Graduate focus', value: 'MS Computer Science' },
     { label: 'Project range', value: 'Backend, cloud, data, AI' },
     { label: 'Core stack', value: 'Java, AWS, Kubernetes' },
@@ -112,7 +112,7 @@ export const contacts: ContactItem[] = [
 export const experiences: Experience[] = [
   {
     company: 'BOLD Technology Systems',
-    role: 'Software Engineer',
+    role: 'Senior Software Engineer',
     location: 'Noida, India',
     period: 'Sep 2026 - Present',
     summary:
@@ -693,7 +693,7 @@ export const skillProfiles: SkillProfile[] = [
     applications: [
       {
         type: 'Work Experience',
-        title: 'BOLD Technology Systems - Software Engineer',
+        title: 'BOLD Technology Systems - Senior Software Engineer',
         context: 'Monster employer accounts',
         detail: 'Build Java services on autoscaling Kubernetes that process account events through Kinesis, SQS, and SNS and store updates in RDS MySQL and DynamoDB.',
         skills: ['AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB'],
