@@ -78,7 +78,7 @@ export const profile = {
     { label: 'Current role', value: 'Senior Software Engineer at BOLD' },
     { label: 'Graduate focus', value: 'MS Computer Science' },
     { label: 'Project range', value: 'Backend, cloud, data, AI' },
-    { label: 'Core stack', value: 'Java, AWS, Kubernetes' },
+    { label: 'Core stack', value: 'Java 11/17/21, AWS, Kubernetes' },
   ],
 }
 
@@ -123,7 +123,7 @@ export const experiences: Experience[] = [
       'Tuned JVM memory settings in Kubernetes pods and reduced replica counts on high-use services based on observed demand. Support zero-downtime releases through GitHub, Jenkins, and Spinnaker.',
       'Built and shared GitHub Copilot agents that locate relevant code, analyze Jira tickets, document business and code flows, and carry approved changes through implementation, testing, and pull requests with human review and rollback support.',
     ],
-    stack: ['Java', 'Microservices', 'AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB', 'Jenkins', 'Spinnaker', 'GitHub Copilot'],
+    stack: ['Java 11', 'Java 17', 'Java 21', 'Microservices', 'AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB', 'Jenkins', 'Spinnaker', 'GitHub Copilot'],
   },
   {
     company: 'NTT DATA',
@@ -517,9 +517,16 @@ export const skillProfiles: SkillProfile[] = [
     category: 'Languages & Backend',
     years: '4+ years professional',
     summary:
-      'Primary backend language across enterprise healthcare, automotive, and training applications, with work spanning services, integration logic, debugging, testing, and release delivery.',
-    aliases: ['Java', 'Java 8', 'Java 11', 'J2EE'],
+      'Primary backend language across recruitment, healthcare, automotive, and training applications, with work spanning services, integration logic, debugging, testing, and release delivery.',
+    aliases: ['Java', 'Java 8', 'Java 11', 'Java 17', 'Java 21', 'J2EE'],
     applications: [
+      {
+        type: 'Work Experience',
+        title: 'BOLD Technology Systems - Senior Software Engineer',
+        context: 'Monster employer accounts',
+        detail: 'Use Java 11, 17, and 21 across event-driven employer account microservices deployed on AWS and Kubernetes.',
+        skills: ['Java 11', 'Java 17', 'Java 21', 'Microservices', 'AWS', 'Kubernetes'],
+      },
       {
         type: 'Work Experience',
         title: 'NTT DATA - Software Development Analyst',
