@@ -60,7 +60,7 @@ export type SkillProfile = {
 
 export const profile = {
   name: 'Kunal Maheshwari',
-  title: 'Backend Software Engineer / Software Developer',
+  title: 'Java Backend Engineer',
   location: 'Haldwani, Uttarakhand, India',
   phone: '9258446350',
   email: 'work.kunal.maheshwari@gmail.com',
@@ -68,17 +68,17 @@ export const profile = {
   github: 'https://github.com/preferablehuman',
   resume: `${import.meta.env.BASE_URL}Kunal_Maheshwari_Resume.pdf`,
   summary:
-    'Backend Software Engineer with 4.6+ years of experience building Java/Spring backend systems, REST/SOAP APIs, cloud-native integrations, distributed data pipelines, and privacy-oriented AI platforms across healthcare, automotive, AWS, and Azure environments.',
+    'Java backend engineer at BOLD, building event-driven microservices for Monster’s employer accounts platform on AWS and Kubernetes. Previously delivered Java and Spring integrations in healthcare and automotive. Holds an MS in Computer Science from Central Michigan University.',
   positioning: [
-    'My professional path starts with enterprise Java delivery at Capgemini, where I worked across automotive applications, REST integrations, SQL tuning, CI/CD pipelines, and code quality practices in Agile teams.',
-    'At NTT DATA, the work moved deeper into healthcare insurance integrations: Java 8/11 services, SOAP APIs, IBM WebSphere, CAQH-aligned workflows, Azure Relay, Azure Service Bus, JMS, release delivery, production support, and observability improvements.',
-    'My graduate work at Central Michigan University extends that backend foundation into cloud, data, and AI systems. The projects here are written to show what I built, what evidence supports it, and how my experience can translate into backend, cloud integration, data platform, or applied AI engineering roles.',
+    'At BOLD, I build services that track employer balances, spending, and usage, update accounts as events arrive, and provide account data to internal services.',
+    'I tune JVM memory and Kubernetes replica counts based on production demand. I also build GitHub Copilot agents that ground Jira analysis and implementation plans in the codebase and require human approval before changes proceed.',
+    'Before BOLD, I worked on healthcare integrations at NTT DATA and automotive vehicle configuration at Capgemini. My graduate work covered cloud data pipelines and privacy-oriented model serving.',
   ],
   stats: [
-    { label: 'Work overview', value: 'Capgemini + NTT DATA' },
+    { label: 'Current role', value: 'Software Engineer at BOLD' },
     { label: 'Graduate focus', value: 'MS Computer Science' },
     { label: 'Project range', value: 'Backend, cloud, data, AI' },
-    { label: 'Core stack', value: 'Java, Spring, SQL, APIs' },
+    { label: 'Core stack', value: 'Java, AWS, Kubernetes' },
   ],
 }
 
@@ -111,8 +111,23 @@ export const contacts: ContactItem[] = [
 
 export const experiences: Experience[] = [
   {
+    company: 'BOLD Technology Systems',
+    role: 'Software Engineer',
+    location: 'Noida, India',
+    period: 'Sep 2026 - Present',
+    summary:
+      'Build and operate Java microservices for Monster’s employer and job-poster accounts platform on AWS.',
+    highlights: [
+      'Ship backend features for account balances, spending and usage tracking, account updates, and internal account-data access.',
+      'Work on services that publish and consume events through Amazon Kinesis, SQS, and SNS, apply account business rules, and persist changes in Amazon RDS for MySQL and DynamoDB.',
+      'Tuned JVM memory settings in Kubernetes pods and reduced replica counts on high-use services based on observed demand. Support zero-downtime releases through GitHub, Jenkins, and Spinnaker.',
+      'Built and shared GitHub Copilot agents that locate relevant code, analyze Jira tickets, document business and code flows, and carry approved changes through implementation, testing, and pull requests with human review and rollback support.',
+    ],
+    stack: ['Java', 'Microservices', 'AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB', 'Jenkins', 'Spinnaker', 'GitHub Copilot'],
+  },
+  {
     company: 'NTT DATA',
-    role: 'Software Developer',
+    role: 'Software Development Analyst',
     location: 'Bengaluru, India',
     period: 'Aug 2022 - Aug 2024',
     summary:
@@ -483,7 +498,7 @@ export const skillGroups = [
   },
   {
     name: 'Cloud & DevOps',
-    skills: ['AWS ECS', 'AWS EC2', 'AWS Lambda', 'AWS RDS', 'AWS S3', 'AWS EFS', 'EventBridge', 'QuickSight', 'Azure Functions', 'Azure Service Bus', 'Azure Relay', 'Azure DevOps', 'Docker', 'Kubernetes', 'Terraform', 'GitOps', 'Jenkins', 'GitLab CI/CD', 'Maven', 'IBM UrbanCode Deploy', 'Git', 'SVN'],
+    skills: ['AWS ECS', 'AWS EC2', 'AWS Lambda', 'AWS RDS', 'AWS S3', 'AWS EFS', 'EventBridge', 'QuickSight', 'Azure Functions', 'Azure Service Bus', 'Azure Relay', 'Azure DevOps', 'Docker', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'DynamoDB', 'MySQL', 'Spinnaker', 'GitHub Copilot', 'Terraform', 'GitOps', 'Jenkins', 'GitLab CI/CD', 'Maven', 'IBM UrbanCode Deploy', 'Git', 'SVN'],
   },
   {
     name: 'Data & Tools',
@@ -507,7 +522,7 @@ export const skillProfiles: SkillProfile[] = [
     applications: [
       {
         type: 'Work Experience',
-        title: 'NTT DATA - Software Developer',
+        title: 'NTT DATA - Software Development Analyst',
         context: 'Healthcare insurance integrations',
         detail: 'Built and supported Java 8/11 services, SOAP integrations, WebSphere deployments, production debugging, and CI/CD release work.',
         skills: ['Java 8/11', 'Spring Framework', 'SOAP APIs', 'IBM WebSphere', 'Jenkins'],
@@ -539,7 +554,7 @@ export const skillProfiles: SkillProfile[] = [
     applications: [
       {
         type: 'Work Experience',
-        title: 'NTT DATA - Software Developer',
+        title: 'NTT DATA - Software Development Analyst',
         context: 'SOA healthcare services',
         detail: 'Worked with Java/Spring service implementations supporting healthcare integration workflows and enterprise release pipelines.',
         skills: ['Spring Framework', 'Java 8/11', 'SOAP APIs', 'IBM WebSphere'],
@@ -603,7 +618,7 @@ export const skillProfiles: SkillProfile[] = [
     applications: [
       {
         type: 'Work Experience',
-        title: 'NTT DATA - Software Developer',
+        title: 'NTT DATA - Software Development Analyst',
         context: 'Healthcare insurance services',
         detail: 'Engineered SOA-based services using SOAP APIs, Java 8/11, IBM WebSphere, CAQH v2/v4 standards, and enterprise release workflows.',
         skills: ['SOAP APIs', 'SOA', 'Java 8/11', 'IBM WebSphere'],
@@ -653,14 +668,14 @@ export const skillProfiles: SkillProfile[] = [
     applications: [
       {
         type: 'Work Experience',
-        title: 'NTT DATA - Software Developer',
+        title: 'NTT DATA - Software Development Analyst',
         context: 'Hybrid healthcare integrations',
         detail: 'Designed integration pipelines using Azure Relay, Azure Service Bus, Azure Functions, certificate-based API Gateway authentication, and JMS queues.',
         skills: ['Azure Relay', 'Azure Service Bus', 'Azure Functions', 'Azure DevOps'],
       },
       {
         type: 'Work Experience',
-        title: 'NTT DATA - Software Developer',
+        title: 'NTT DATA - Software Development Analyst',
         context: 'Release delivery',
         detail: 'Used Azure DevOps with Maven, Jenkins, IBM UrbanCode Deploy, Git/SVN, and environment-based release delivery.',
         skills: ['Azure DevOps', 'CI/CD', 'Jenkins', 'UrbanCode'],
@@ -671,11 +686,18 @@ export const skillProfiles: SkillProfile[] = [
     slug: 'aws',
     name: 'AWS',
     category: 'Cloud & DevOps',
-    years: '1+ year project-based',
+    years: 'Production and graduate project experience',
     summary:
-      'Applied in graduate cloud and data projects using Terraform-defined services, containerized workloads, object storage, serverless triggers, and managed databases.',
-    aliases: ['AWS ECS', 'AWS EC2', 'AWS Lambda', 'AWS RDS', 'AWS S3', 'AWS EFS'],
+      'Used for cloud-native Java microservices in production and Terraform-managed data infrastructure in graduate projects.',
+    aliases: ['AWS ECS', 'AWS EC2', 'AWS Lambda', 'AWS RDS', 'AWS S3', 'AWS EFS', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'DynamoDB'],
     applications: [
+      {
+        type: 'Work Experience',
+        title: 'BOLD Technology Systems - Software Engineer',
+        context: 'Monster employer accounts',
+        detail: 'Build Java services on autoscaling Kubernetes that process account events through Kinesis, SQS, and SNS and store updates in RDS MySQL and DynamoDB.',
+        skills: ['AWS', 'Kubernetes', 'Amazon Kinesis', 'Amazon SQS', 'Amazon SNS', 'AWS RDS', 'MySQL', 'DynamoDB'],
+      },
       {
         type: 'Project',
         title: 'NYU Taxi Data Analysis Platform',
